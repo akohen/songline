@@ -13,8 +13,8 @@ export const API_BASE = "https://api.spotify.com/v1";
  * Only what the game needs.
  *
  * - `streaming` and the two user-read scopes are required by the Web Playback SDK.
- * - `user-read-private` also yields `country`, needed for market-correct track
- *   resolution, and `product`, which is how we detect Premium.
+ * - `user-read-private` once also yielded `product` (our Premium check) and
+ *   `country` on `/v1/me`; Spotify removed both in 2026. See classifyPremium.
  * - The playback-state scopes cover transferring playback to our device and
  *   controlling it.
  *

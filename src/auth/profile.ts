@@ -5,10 +5,11 @@ import { AuthError } from "@/auth/spotifyAuth";
 export type SpotifyProfile = {
   id: string;
   display_name: string | null;
-  /** "premium" | "free" | "open". Requires the user-read-private scope. */
-  product: string;
-  /** ISO 3166-1 alpha-2, for market-correct track resolution. */
-  country: string;
+  /**
+   * "premium" | "free" | "open". Absent since Spotify's February 2026 Web API
+   * changes removed it (and `country`) from the user object — see classifyPremium.
+   */
+  product?: string;
 };
 
 export type PremiumStatus = "premium" | "not-premium";
@@ -22,8 +23,14 @@ export type PremiumStatus = "premium" | "not-premium";
  * Known gap: Spotify excludes mobile-only Premium plans from the SDK, but those
  * accounts still report `product: "premium"` here. This check cannot catch them;
  * they will fail later, when the player initialises. See docs/tech/spotify-constraints.md.
+ *
+ * A missing `product` means "Spotify no longer tells us", not "free": treating it as
+ * a rejection locked out every Premium account once Spotify dropped the field. Those
+ * users pass here, and a free account is still stopped by the SDK's `account_error`
+ * or the play request's 403, which the adapter reports as not_premium.
  */
 export function classifyPremium(profile: SpotifyProfile): PremiumStatus {
+  if (profile.product === undefined) return "premium";
   return profile.product === "premium" ? "premium" : "not-premium";
 }
 

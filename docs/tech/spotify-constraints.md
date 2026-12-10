@@ -31,6 +31,16 @@ audio files, or a licensed provider — not the app.
 
 - **Spotify Premium is required.** The Web Playback SDK refuses to start for free
   accounts. Mobile-only Premium plans are also excluded.
+- **`GET /v1/me` no longer reports the plan.** Spotify's February 2026 Web API
+  changes removed `product` (and `country`) from the user object, rolled out to
+  existing development-mode apps from March 2026. The login check used to reject
+  anything but `product: "premium"`, so once the field vanished *every* account —
+  Premium included — landed on the "Premium required" screen. The check now blocks
+  only when Spotify affirmatively reports a non-Premium plan; when the field is
+  absent it lets the user through, and a genuinely free account is still refused
+  when the SDK starts (`account_error`) or on the first play request (`403`), both
+  of which already surface as a Premium message. The early check is a courtesy,
+  not the guarantee.
 - **No 30-second preview fallback.** `preview_url` was deprecated in November 2024
   and returns `null` for apps created after that date. There is no free-tier path.
 - **No client secret.** A static SPA cannot hold one. Use **Authorization Code with
@@ -77,7 +87,7 @@ authorize and token endpoints.
 | Scope | Why |
 |---|---|
 | `streaming` | Required by the Web Playback SDK |
-| `user-read-email`, `user-read-private` | Required by the SDK; also gives the user's `country` for market-correct track resolution |
+| `user-read-email`, `user-read-private` | Required by the SDK. Once also returned `product` and `country` from `/v1/me`; Spotify removed both in 2026 |
 | `user-modify-playback-state` | Start/pause/seek, transfer playback to our device |
 | `user-read-playback-state` | Read device list and current state |
 
@@ -308,7 +318,8 @@ difficulty rating, deck generation by mood) that depends on them.
 ## Summary of requirements this imposes
 
 1. PKCE auth with proactive silent token refresh.
-2. Premium detection at login, with a clear failure message rather than a broken player.
+2. Premium detection at login where Spotify still reports the plan, with a clear failure
+   message rather than a broken player.
 3. A metadata-suppression layer covering our UI and the Media Session API.
 4. Years sourced from curated deck data, never the API.
 5. Market-aware track resolution with graceful skipping of unplayable cards.
