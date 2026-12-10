@@ -1092,6 +1092,13 @@ code {
   display: flex;
   flex-direction: column;
   gap: var(--space-2);
+  /* Without a cap, a list taller than the screen (the deck picker, once there were
+     nine decks) pushed its first options off the top, and the body scroll lock left
+     no way to reach them. The sheet scrolls itself instead; the gap above it keeps
+     the scrim visible as a tap-to-close target. */
+  max-height: 85dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
   z-index: 10;
   animation: sheet-in 0.2s ease both;
 }

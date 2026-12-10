@@ -345,6 +345,10 @@ Tapping either row opens a sheet listing all options as the same `deck-card` pat
 (≥64px, `aria-pressed` marks the current one with an amber border); picking one sets
 the value and closes the sheet immediately — no separate confirm step.
 
+A sheet is capped at 85% of the viewport height and scrolls within itself. Before the
+cap, the deck list outgrew a phone screen once there were nine decks: the top options
+were pushed off-screen, and the background scroll lock left no way to reach them.
+
 **Start always starts a new game, and Resume is the only way into a saved one.**
 Restoring used to happen just by arriving at the round screen, which left no way to ask
 for a fresh game and no way to tell which one you had got. See invariant 4 in
