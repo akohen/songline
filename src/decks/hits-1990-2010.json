@@ -1,0 +1,1003 @@
+{
+  "id": "hits-1990-2010",
+  "name": "1990–2010",
+  "description": "Pop, rock, rap and French hits from 1990 to 2010, drawn from the other decks",
+  "language": "mul",
+  "market": "FR",
+  "cards": [
+    {
+      "spotifyTrackId": "57bgtoPSgt236HzfBOd8kj",
+      "year": 1990,
+      "title": "Thunderstruck",
+      "artist": "AC/DC"
+    },
+    {
+      "spotifyTrackId": "6gZVQvQZOFpzIy3HblJ20F",
+      "year": 1990,
+      "title": "Man in the Box",
+      "artist": "Alice In Chains"
+    },
+    {
+      "spotifyTrackId": "1Pr2b8WV0rFkSAjrnzUeDc",
+      "year": 1990,
+      "title": "Sweetness and Light",
+      "artist": "Lush",
+      "notes": "Miki Berenyi; comp Gala."
+    },
+    {
+      "spotifyTrackId": "6GKfnB8wQhmCqsHmgDAkN4",
+      "year": 1990,
+      "title": "Casser la voix",
+      "artist": "Patrick Bruel",
+      "notes": "On the album Alors regarde (1989); single 1990."
+    },
+    {
+      "spotifyTrackId": "5GHY1DFWKz3Prg2V0Iodqo",
+      "year": 1990,
+      "title": "Nothing Compares 2 U",
+      "artist": "Sinéad O'Connor"
+    },
+    {
+      "spotifyTrackId": "05NYcsjJwOYq4jIiKPVj9p",
+      "year": 1990,
+      "title": "Hard To Handle",
+      "artist": "The Black Crowes"
+    },
+    {
+      "spotifyTrackId": "3YRCqOhFifThpSRFJ1VWFM",
+      "year": 1991,
+      "title": "November Rain",
+      "artist": "Guns N' Roses"
+    },
+    {
+      "spotifyTrackId": "7esR7jO5Fyl78B6CwwhZJy",
+      "year": 1991,
+      "title": "Caroline",
+      "artist": "MC Solaar"
+    },
+    {
+      "spotifyTrackId": "3DwQ7AH3xGD9h65ezslm6q",
+      "year": 1991,
+      "title": "Enter Sandman",
+      "artist": "Metallica"
+    },
+    {
+      "spotifyTrackId": "15XYdD283tK9iyJzL738bn",
+      "year": 1991,
+      "title": "Désenchantée",
+      "artist": "Mylène Farmer"
+    },
+    {
+      "spotifyTrackId": "4CeeEOM32jQcH3eN9Q2dGj",
+      "year": 1991,
+      "title": "Smells Like Teen Spirit",
+      "artist": "Nirvana"
+    },
+    {
+      "spotifyTrackId": "1L94M3KIu7QluZe63g64rv",
+      "year": 1991,
+      "title": "Alive",
+      "artist": "Pearl Jam"
+    },
+    {
+      "spotifyTrackId": "31AOj9sFz2gM0O3hMARRBx",
+      "year": 1991,
+      "title": "Losing My Religion",
+      "artist": "R.E.M."
+    },
+    {
+      "spotifyTrackId": "47C8ia2xbsaYpeGHo02dxZ",
+      "year": 1992,
+      "title": "Le courage des oiseaux",
+      "artist": "Dominique A",
+      "notes": "2012 remaster of the 1992 La Fossette recording."
+    },
+    {
+      "spotifyTrackId": "6p8eFfPw3nQkf37aT3AkmK",
+      "year": 1992,
+      "title": "Fear of the Dark",
+      "artist": "Iron Maiden"
+    },
+    {
+      "spotifyTrackId": "3z5ggGtcs4t8pizW521gW9",
+      "year": 1992,
+      "title": "Pretend We're Dead",
+      "artist": "L7",
+      "notes": "Album Bricks Are Heavy."
+    },
+    {
+      "spotifyTrackId": "62J6RO53R6vNhOB6QXajFV",
+      "year": 1992,
+      "title": "Creep",
+      "artist": "Radiohead",
+      "notes": "Single released Sept 1992; the album Pablo Honey followed in 1993."
+    },
+    {
+      "spotifyTrackId": "59WN2psjkt1tyaxjspN8fp",
+      "year": 1992,
+      "title": "Killing in the Name",
+      "artist": "Rage Against the Machine",
+      "notes": "Original 1992 recording on the XX anniversary edition."
+    },
+    {
+      "spotifyTrackId": "3jJZVeExYzVYiV6Y9Fl3DX",
+      "year": 1992,
+      "title": "Plush",
+      "artist": "Stone Temple Pilots"
+    },
+    {
+      "spotifyTrackId": "4eHbdreAnSOrDDsFfc4Fpm",
+      "year": 1992,
+      "title": "I Will Always Love You",
+      "artist": "Whitney Houston",
+      "notes": "Dolly Parton wrote and released it in 1974; this is the 1992 recording."
+    },
+    {
+      "spotifyTrackId": "2W4ZxAHZAXOf6r65pCskGR",
+      "year": 1993,
+      "title": "Foule sentimentale",
+      "artist": "Alain Souchon"
+    },
+    {
+      "spotifyTrackId": "6ri4yWOtcfGpTcigL2YeBe",
+      "year": 1993,
+      "title": "Sensualité",
+      "artist": "Axelle Red"
+    },
+    {
+      "spotifyTrackId": "7n3REqDfZBpkd0bEpGu2H3",
+      "year": 1993,
+      "title": "Mr. Jones",
+      "artist": "Counting Crows"
+    },
+    {
+      "spotifyTrackId": "4P4PHxZQ1FcwQKKnfEPsAZ",
+      "year": 1993,
+      "title": "Schrei nach Liebe",
+      "artist": "Die Ärzte"
+    },
+    {
+      "spotifyTrackId": "3IuSgREoO5y88HdIcE2Xee",
+      "year": 1993,
+      "title": "I'd Do Anything For Love (But I Won't Do That)",
+      "artist": "Meat Loaf"
+    },
+    {
+      "spotifyTrackId": "1sTWIzAlg8HapeWz2fXvfJ",
+      "year": 1994,
+      "title": "Je t'aimais, je t'aime et je t'aimerai",
+      "artist": "Francis Cabrel",
+      "notes": "Remaster of the Samedi soir sur la terre (1994) recording."
+    },
+    {
+      "spotifyTrackId": "6L89mwZXSOwYl76YXfX13s",
+      "year": 1994,
+      "title": "Basket Case",
+      "artist": "Green Day"
+    },
+    {
+      "spotifyTrackId": "3174ZvyMdj3iaMHBHgVvE9",
+      "year": 1994,
+      "title": "Je danse le Mia",
+      "artist": "IAM",
+      "notes": "On the 1993 album Ombre est lumière (reissue); single 1994."
+    },
+    {
+      "spotifyTrackId": "3Ty7OTBNSigGEpeW2PqcsC",
+      "year": 1994,
+      "title": "Glory Box",
+      "artist": "Portishead",
+      "notes": "Beth Gibbons; album Dummy."
+    },
+    {
+      "spotifyTrackId": "3ZpQiJ78LKINrW9SQTgbXd",
+      "year": 1994,
+      "title": "All I Wanna Do",
+      "artist": "Sheryl Crow",
+      "notes": "On Tuesday Night Music Club (1993); single 1994."
+    },
+    {
+      "spotifyTrackId": "4xdHI4eFNst0vTZuuKrWjr",
+      "year": 1994,
+      "title": "Black Hole Sun",
+      "artist": "Soundgarden"
+    },
+    {
+      "spotifyTrackId": "3gjHnylel3PTRpjS44ocqr",
+      "year": 1994,
+      "title": "Zombie",
+      "artist": "The Cranberries",
+      "notes": "ID is the 2025 remaster of the original 1994 No Need to Argue recording."
+    },
+    {
+      "spotifyTrackId": "1FkoVC85Ds3mFoK0fVqEqP",
+      "year": 1994,
+      "title": "Self Esteem",
+      "artist": "The Offspring"
+    },
+    {
+      "spotifyTrackId": "3jS7bB0oXVOwGFZn3aE5NV",
+      "year": 1995,
+      "title": "You Oughta Know",
+      "artist": "Alanis Morissette",
+      "notes": "2015 remaster of Jagged Little Pill (1995)."
+    },
+    {
+      "spotifyTrackId": "3mgFUpTSGwwyZL11YTu8cw",
+      "year": 1995,
+      "title": "Respect",
+      "artist": "Alliance Ethnik",
+      "notes": "Feat. Vinia Mojica; original recording on a deluxe reissue."
+    },
+    {
+      "spotifyTrackId": "6mYSphiU3Qg07g37bZlE4c",
+      "year": 1995,
+      "title": "Pour que tu m'aimes encore",
+      "artist": "Céline Dion",
+      "notes": "Album D'eux."
+    },
+    {
+      "spotifyTrackId": "5lWRaa0fBxDE5yU91npPq7",
+      "year": 1995,
+      "title": "Just a Girl",
+      "artist": "No Doubt",
+      "notes": "Gwen Stefani; album Tragic Kingdom."
+    },
+    {
+      "spotifyTrackId": "1qPbGZqppFwLwcBC1JQ6Vr",
+      "year": 1995,
+      "title": "Wonderwall",
+      "artist": "Oasis"
+    },
+    {
+      "spotifyTrackId": "3h5zik31hTTat9jmpCZZNC",
+      "year": 1995,
+      "title": "1979",
+      "artist": "The Smashing Pumpkins"
+    },
+    {
+      "spotifyTrackId": "6qspW4YKycviDFjHBOaqUY",
+      "year": 1995,
+      "title": "Waterfalls",
+      "artist": "TLC",
+      "notes": "On CrazySexyCool (1994); single 1995."
+    },
+    {
+      "spotifyTrackId": "5WGQYYrk9ITIT3PEOjtTBY",
+      "year": 1995,
+      "title": "Zen",
+      "artist": "Zazie",
+      "notes": "Title track of the album Zen (1995); Spotify reports 1996."
+    },
+    {
+      "spotifyTrackId": "6PNvv1dmDbOWrAYwEcuKBX",
+      "year": 1996,
+      "title": "Criminal",
+      "artist": "Fiona Apple",
+      "notes": "Album Tidal."
+    },
+    {
+      "spotifyTrackId": "0cYX51Hneb8qIOx0tHm7ng",
+      "year": 1996,
+      "title": "Aïcha",
+      "artist": "Khaled",
+      "notes": "\"Version Mixte\" (the single version), album Sahra."
+    },
+    {
+      "spotifyTrackId": "5cYrrz28M629ZyiV5gz1f3",
+      "year": 1996,
+      "title": "Un jour en France",
+      "artist": "Noir Désir",
+      "notes": "Album 666.667 Club."
+    },
+    {
+      "spotifyTrackId": "3T3on6iqfXhwc0BXAM1era",
+      "year": 1996,
+      "title": "Lucie",
+      "artist": "Pascal Obispo"
+    },
+    {
+      "spotifyTrackId": "1Je1IMUlBXcx1Fz0WE7oPT",
+      "year": 1996,
+      "title": "Wannabe",
+      "artist": "Spice Girls",
+      "notes": "Album Spice."
+    },
+    {
+      "spotifyTrackId": "3B4q6KbHbGV51HO3GznBFF",
+      "year": 1996,
+      "title": "What I Got",
+      "artist": "Sublime"
+    },
+    {
+      "spotifyTrackId": "7aQjPecQdIuNd1sz3KCDhD",
+      "year": 1996,
+      "title": "Lovefool",
+      "artist": "The Cardigans",
+      "notes": "Remastered copy of the 1996 recording."
+    },
+    {
+      "spotifyTrackId": "5Ihd9HrPvOADyVoonH9ZjB",
+      "year": 1996,
+      "title": "Un-Break My Heart",
+      "artist": "Toni Braxton",
+      "notes": "Album Secrets."
+    },
+    {
+      "spotifyTrackId": "1di1BEgJYzPvXUuinsYJGP",
+      "year": 1997,
+      "title": "Everybody (Backstreet's Back)",
+      "artist": "Backstreet Boys"
+    },
+    {
+      "spotifyTrackId": "3GfOAdcoc3X5GPiiXmpBjK",
+      "year": 1997,
+      "title": "Song 2",
+      "artist": "Blur"
+    },
+    {
+      "spotifyTrackId": "5UWwZ5lm5PKu6eKsHAGxOk",
+      "year": 1997,
+      "title": "Everlong",
+      "artist": "Foo Fighters"
+    },
+    {
+      "spotifyTrackId": "0Wr98MVkENZXddiLB3bPb0",
+      "year": 1997,
+      "title": "J't'emmène au vent",
+      "artist": "Louise Attaque"
+    },
+    {
+      "spotifyTrackId": "3i6qNxyVgIdUZTTi5m25EM",
+      "year": 1997,
+      "title": "Bitch",
+      "artist": "Meredith Brooks",
+      "notes": "Album Blurring the Edges."
+    },
+    {
+      "spotifyTrackId": "2WRzpLD8qDRrxMXc63E5WJ",
+      "year": 1997,
+      "title": "The Rain (Supa Dupa Fly)",
+      "artist": "Missy Elliott",
+      "notes": "Album Supa Dupa Fly."
+    },
+    {
+      "spotifyTrackId": "5awDvzxWfd53SSrsRZ8pXO",
+      "year": 1997,
+      "title": "Du Hast",
+      "artist": "Rammstein"
+    },
+    {
+      "spotifyTrackId": "57iDDD9N9tTWe75x6qhStw",
+      "year": 1997,
+      "title": "Bitter Sweet Symphony",
+      "artist": "The Verve",
+      "notes": "ID is the 2016 remaster of the original Urban Hymns recording."
+    },
+    {
+      "spotifyTrackId": "3MjUtNVVq3C8Fn0MP3zhXa",
+      "year": 1998,
+      "title": "...Baby One More Time",
+      "artist": "Britney Spears",
+      "notes": "Single released Oct 1998; the album followed in Jan 1999."
+    },
+    {
+      "spotifyTrackId": "2V4Bc2I962j7acQj1N0PiQ",
+      "year": 1998,
+      "title": "Celebrity Skin",
+      "artist": "Hole",
+      "notes": "Courtney Love; album Celebrity Skin."
+    },
+    {
+      "spotifyTrackId": "60VNmTr9ox1PaCIOCprfIa",
+      "year": 1998,
+      "title": "Allumer le feu",
+      "artist": "Johnny Hallyday"
+    },
+    {
+      "spotifyTrackId": "6W21LNLz9Sw7sUSNWMSHRu",
+      "year": 1998,
+      "title": "Freak On a Leash",
+      "artist": "Korn"
+    },
+    {
+      "spotifyTrackId": "0uEp9E98JB5awlA084uaIg",
+      "year": 1998,
+      "title": "Doo Wop (That Thing)",
+      "artist": "Lauryn Hill",
+      "notes": "Album The Miseducation of Lauryn Hill."
+    },
+    {
+      "spotifyTrackId": "64gCM9yZv2jpNflclKUnXu",
+      "year": 1998,
+      "title": "La Tribu de Dana",
+      "artist": "Manau"
+    },
+    {
+      "spotifyTrackId": "19wTIVLYwubMX8XZppB6lH",
+      "year": 1998,
+      "title": "Laisse pas traîner ton fils",
+      "artist": "Suprême NTM"
+    },
+    {
+      "spotifyTrackId": "4gbY28n5Sbg5yZGpyjyP6G",
+      "year": 1998,
+      "title": "L'Hymne de nos campagnes",
+      "artist": "Tryo",
+      "notes": "The song's original release is the live version on Mamagubida (1998)."
+    },
+    {
+      "spotifyTrackId": "2m1hi0nfMR9vdGC8UcrnwU",
+      "year": 1999,
+      "title": "All The Small Things",
+      "artist": "blink-182"
+    },
+    {
+      "spotifyTrackId": "7H6ev70Weq6DdpZyyTmUXk",
+      "year": 1999,
+      "title": "Say My Name",
+      "artist": "Destiny's Child"
+    },
+    {
+      "spotifyTrackId": "7nnWIPM5hwE3DaUBkvOIpy",
+      "year": 1999,
+      "title": "Drive",
+      "artist": "Incubus"
+    },
+    {
+      "spotifyTrackId": "48UPSzbZjgc449aqz8bxox",
+      "year": 1999,
+      "title": "Californication",
+      "artist": "Red Hot Chili Peppers"
+    },
+    {
+      "spotifyTrackId": "6sxptembJVty4sNtcPMAVz",
+      "year": 1999,
+      "title": "Man! I Feel Like a Woman!",
+      "artist": "Shania Twain",
+      "notes": "On Come On Over (1997); single 1999."
+    },
+    {
+      "spotifyTrackId": "2P1ZqQq8rQtmV7BLZ0Junn",
+      "year": 1999,
+      "title": "All Star",
+      "artist": "Smash Mouth"
+    },
+    {
+      "spotifyTrackId": "7JGmpugbdiVWskY1S3EmTY",
+      "year": 1999,
+      "title": "Tomber la chemise",
+      "artist": "Zebda",
+      "notes": "On the album Essence Ordinaire (1998); breakout single 1999."
+    },
+    {
+      "spotifyTrackId": "3AJwUDP919kvQ9QcozQPxg",
+      "year": 2000,
+      "title": "Yellow",
+      "artist": "Coldplay"
+    },
+    {
+      "spotifyTrackId": "0DiWol3AO6WpXZgp0goxAV",
+      "year": 2000,
+      "title": "One More Time",
+      "artist": "Daft Punk",
+      "notes": "Single released Nov 2000; Discovery followed in 2001."
+    },
+    {
+      "spotifyTrackId": "7MRyru6giOwdtFYL5KQEVq",
+      "year": 2000,
+      "title": "Seul",
+      "artist": "Garou"
+    },
+    {
+      "spotifyTrackId": "2aGw77pZqli064JiPuXYRi",
+      "year": 2000,
+      "title": "I'm Like a Bird",
+      "artist": "Nelly Furtado",
+      "notes": "Album Whoa, Nelly!."
+    },
+    {
+      "spotifyTrackId": "0I3q5fE6wg7LIfHGngUTnV",
+      "year": 2000,
+      "title": "Ms. Jackson",
+      "artist": "OutKast"
+    },
+    {
+      "spotifyTrackId": "021V1SD9hL2t6H7WF6uzp1",
+      "year": 2000,
+      "title": "Last Resort",
+      "artist": "Papa Roach"
+    },
+    {
+      "spotifyTrackId": "20j7B6mL9gnNvG3ic6Vwh5",
+      "year": 2000,
+      "title": "Hate To Say I Told You So",
+      "artist": "The Hives"
+    },
+    {
+      "spotifyTrackId": "25FTMokYEbEWHEdss5JLZS",
+      "year": 2000,
+      "title": "Teenage Dirtbag",
+      "artist": "Wheatus"
+    },
+    {
+      "spotifyTrackId": "0KQx6HOpJueiSkztcS0r7D",
+      "year": 2001,
+      "title": "Fallin'",
+      "artist": "Alicia Keys"
+    },
+    {
+      "spotifyTrackId": "2rbOfMNGeAJ46REyCtxqDf",
+      "year": 2001,
+      "title": "Alter Ego",
+      "artist": "Jean-Louis Aubert",
+      "notes": "Solo; album Comme un accord."
+    },
+    {
+      "spotifyTrackId": "6GG73Jik4jUlQCkKg9JuGO",
+      "year": 2001,
+      "title": "The Middle",
+      "artist": "Jimmy Eat World"
+    },
+    {
+      "spotifyTrackId": "60a0Rd6pjrkxjPbaKzXjfq",
+      "year": 2001,
+      "title": "In the End",
+      "artist": "Linkin Park",
+      "notes": "On the album Hybrid Theory (2000); single 2001."
+    },
+    {
+      "spotifyTrackId": "4FL6ttDXeXjgxXLII24wEX",
+      "year": 2001,
+      "title": "Je serai (ta meilleure amie)",
+      "artist": "Lorie"
+    },
+    {
+      "spotifyTrackId": "2lnzGkdtDj5mtlcOW2yRtG",
+      "year": 2001,
+      "title": "Whenever, Wherever",
+      "artist": "Shakira",
+      "notes": "Album Laundry Service."
+    },
+    {
+      "spotifyTrackId": "1HNE2PX70ztbEl6MLxrpNL",
+      "year": 2001,
+      "title": "In Too Deep",
+      "artist": "Sum 41"
+    },
+    {
+      "spotifyTrackId": "2DlHlPMa4M17kufBvI2lEN",
+      "year": 2001,
+      "title": "Chop Suey!",
+      "artist": "System of a Down"
+    },
+    {
+      "spotifyTrackId": "5xEM5hIgJ1jjgcEBfpkt2F",
+      "year": 2002,
+      "title": "Complicated",
+      "artist": "Avril Lavigne",
+      "notes": "Album Let Go."
+    },
+    {
+      "spotifyTrackId": "5lIOhDGfy2lQJWWwxBm8L4",
+      "year": 2002,
+      "title": "Quelqu'un m'a dit",
+      "artist": "Carla Bruni"
+    },
+    {
+      "spotifyTrackId": "3TCauNPqFiniaYHBvEVoHG",
+      "year": 2002,
+      "title": "Beautiful",
+      "artist": "Christina Aguilera",
+      "notes": "Album Stripped."
+    },
+    {
+      "spotifyTrackId": "5Z01UMMf7V1o0MzF86s6WJ",
+      "year": 2002,
+      "title": "Lose Yourself",
+      "artist": "Eminem"
+    },
+    {
+      "spotifyTrackId": "0BRHnOFm6sjxN1i9LJrUDu",
+      "year": 2002,
+      "title": "The Anthem",
+      "artist": "Good Charlotte"
+    },
+    {
+      "spotifyTrackId": "3J7L4214bjQfnry4dKjZZt",
+      "year": 2002,
+      "title": "Au soleil",
+      "artist": "Jenifer"
+    },
+    {
+      "spotifyTrackId": "1zNXF2svmdlNxfS5XeNUgr",
+      "year": 2002,
+      "title": "Don't Know Why",
+      "artist": "Norah Jones",
+      "notes": "Album Come Away with Me."
+    },
+    {
+      "spotifyTrackId": "6y20BV5L33R8YXM0YuI38N",
+      "year": 2002,
+      "title": "No One Knows",
+      "artist": "Queens of the Stone Age"
+    },
+    {
+      "spotifyTrackId": "7iL6o9tox1zgHpKUfh9vuC",
+      "year": 2003,
+      "title": "In Da Club",
+      "artist": "50 Cent"
+    },
+    {
+      "spotifyTrackId": "5IVuqXILoxVWvWEPm82Jxr",
+      "year": 2003,
+      "title": "Crazy in Love",
+      "artist": "Beyoncé",
+      "notes": "Feat. Jay-Z; album Dangerously in Love."
+    },
+    {
+      "spotifyTrackId": "0COqiPhxzoWICwFCS4eZcp",
+      "year": 2003,
+      "title": "Bring Me to Life",
+      "artist": "Evanescence",
+      "notes": "Amy Lee; album Fallen."
+    },
+    {
+      "spotifyTrackId": "27L8sESb3KR79asDUBu8nW",
+      "year": 2003,
+      "title": "Stacy's Mom",
+      "artist": "Fountains Of Wayne"
+    },
+    {
+      "spotifyTrackId": "5T37zS90GkaMHRj5uNaJpb",
+      "year": 2003,
+      "title": "Le Chemin",
+      "artist": "Kyo",
+      "notes": "Duet with Sita."
+    },
+    {
+      "spotifyTrackId": "003vvx7Niy0yvhvHt4a68B",
+      "year": 2003,
+      "title": "Mr. Brightside",
+      "artist": "The Killers",
+      "notes": "Debut single Sept 2003 (Lizard King, 500 copies); hit on the 2004 reissue and Hot Fuss album."
+    },
+    {
+      "spotifyTrackId": "3dPQuX8Gs42Y7b454ybpMR",
+      "year": 2003,
+      "title": "Seven Nation Army",
+      "artist": "The White Stripes"
+    },
+    {
+      "spotifyTrackId": "0hDQV9X1Da5JrwhK8gu86p",
+      "year": 2003,
+      "title": "Maps",
+      "artist": "Yeah Yeah Yeahs",
+      "notes": "Karen O; remastered copy of Fever to Tell (2003)."
+    },
+    {
+      "spotifyTrackId": "1HOtCYTuOCISpTn9cW6fcz",
+      "year": 2004,
+      "title": "Ma philosophie",
+      "artist": "Amel Bent"
+    },
+    {
+      "spotifyTrackId": "4nz1v2ghmGRo3RTZKxaC3P",
+      "year": 2004,
+      "title": "Face à la mer",
+      "artist": "Calogero",
+      "notes": "Credited Calogero & Passi."
+    },
+    {
+      "spotifyTrackId": "4D0dgZLZWkaWG25NBuxOfS",
+      "year": 2004,
+      "title": "DJ",
+      "artist": "Diam's",
+      "notes": "On the album Brut de femme (2003); single 2004."
+    },
+    {
+      "spotifyTrackId": "20I8RduZC2PWMWTDCZuuAN",
+      "year": 2004,
+      "title": "Take Me Out",
+      "artist": "Franz Ferdinand"
+    },
+    {
+      "spotifyTrackId": "4iVnfuAmwJNAGsiHz8Po6Y",
+      "year": 2004,
+      "title": "Femme Like U",
+      "artist": "K.Maro"
+    },
+    {
+      "spotifyTrackId": "6JY1IdkZGeIcPegKxjSKeb",
+      "year": 2004,
+      "title": "Since U Been Gone",
+      "artist": "Kelly Clarkson",
+      "notes": "Album Breakaway."
+    },
+    {
+      "spotifyTrackId": "61mWefnWQOLf90gepjOCb3",
+      "year": 2004,
+      "title": "Duality",
+      "artist": "Slipknot"
+    },
+    {
+      "spotifyTrackId": "23oxJmDc1V9uLUSmN2LIvx",
+      "year": 2004,
+      "title": "Ocean Avenue",
+      "artist": "Yellowcard"
+    },
+    {
+      "spotifyTrackId": "3DQVgcqaP3iSMbaKsd57l5",
+      "year": 2005,
+      "title": "I Bet You Look Good on the Dancefloor",
+      "artist": "Arctic Monkeys",
+      "notes": "Single 2005; on the album (2006)."
+    },
+    {
+      "spotifyTrackId": "3OK8lPgSMxSLNEQjzCxQXj",
+      "year": 2005,
+      "title": "Le Dîner",
+      "artist": "Bénabar"
+    },
+    {
+      "spotifyTrackId": "53CPBUZViJhspNT8nuAO9L",
+      "year": 2005,
+      "title": "Ta douleur",
+      "artist": "Camille"
+    },
+    {
+      "spotifyTrackId": "2TfSHkHiFO4gRztVIkggkE",
+      "year": 2005,
+      "title": "Sugar, We're Goin Down",
+      "artist": "Fall Out Boy"
+    },
+    {
+      "spotifyTrackId": "5OjCsHeByDYEGxMrb1z8KQ",
+      "year": 2005,
+      "title": "Flying Whales",
+      "artist": "Gojira"
+    },
+    {
+      "spotifyTrackId": "0d28khcov6AiegSCpG5TuT",
+      "year": 2005,
+      "title": "Feel Good Inc.",
+      "artist": "Gorillaz"
+    },
+    {
+      "spotifyTrackId": "2UXjdnCvgGGIXLrAwCVVQT",
+      "year": 2005,
+      "title": "Caravane",
+      "artist": "Raphael"
+    },
+    {
+      "spotifyTrackId": "6dNJ3lasVLPd0078T9yqlm",
+      "year": 2005,
+      "title": "Joker And The Thief",
+      "artist": "Wolfmother"
+    },
+    {
+      "spotifyTrackId": "1L5tZi0izXsi5Kk5OJf4W0",
+      "year": 2006,
+      "title": "Rehab",
+      "artist": "Amy Winehouse"
+    },
+    {
+      "spotifyTrackId": "1vxw6aYJls2oq3gW0DujAo",
+      "year": 2006,
+      "title": "Crazy",
+      "artist": "Gnarls Barkley"
+    },
+    {
+      "spotifyTrackId": "2PTmBINQ8738rxaTruWmTI",
+      "year": 2006,
+      "title": "Saint-Denis",
+      "artist": "Grand Corps Malade",
+      "notes": "Slam; album Midi 20."
+    },
+    {
+      "spotifyTrackId": "3NK28cXAkO5JIM7YOiCQAx",
+      "year": 2006,
+      "title": "Smile",
+      "artist": "Lily Allen",
+      "notes": "Album Alright, Still."
+    },
+    {
+      "spotifyTrackId": "3lPr8ghNDBLc2uZovNyLs9",
+      "year": 2006,
+      "title": "Supermassive Black Hole",
+      "artist": "Muse"
+    },
+    {
+      "spotifyTrackId": "5wQnmLuC1W7ATsArWACrgW",
+      "year": 2006,
+      "title": "Welcome to the Black Parade",
+      "artist": "My Chemical Romance"
+    },
+    {
+      "spotifyTrackId": "5cY8y2XgOfkAh4kSWLFKkz",
+      "year": 2006,
+      "title": "I Write Sins Not Tragedies",
+      "artist": "Panic! At The Disco"
+    },
+    {
+      "spotifyTrackId": "2qaFgVtoMyWAb53M1UcCjj",
+      "year": 2006,
+      "title": "La Lettre",
+      "artist": "Renan Luce"
+    },
+    {
+      "spotifyTrackId": "4E8hgGDOwG5CpiEke6qZMT",
+      "year": 2007,
+      "title": "On s'attache",
+      "artist": "Christophe Maé"
+    },
+    {
+      "spotifyTrackId": "49CP2usyaN98EdtrOWXnal",
+      "year": 2007,
+      "title": "1234",
+      "artist": "Feist",
+      "notes": "Album The Reminder."
+    },
+    {
+      "spotifyTrackId": "33yAEqzKXexYM3WlOYtTfQ",
+      "year": 2007,
+      "title": "D.A.N.C.E.",
+      "artist": "Justice",
+      "notes": "French touch; album †."
+    },
+    {
+      "spotifyTrackId": "1ixbwbeBi5ufN4noUKmW5a",
+      "year": 2007,
+      "title": "Paper Planes",
+      "artist": "M.I.A.",
+      "notes": "Album Kala."
+    },
+    {
+      "spotifyTrackId": "3l9CW99AHtExIRV4hW2N5m",
+      "year": 2007,
+      "title": "Misery Business",
+      "artist": "Paramore",
+      "notes": "Hayley Williams; album Riot!."
+    },
+    {
+      "spotifyTrackId": "113v1MA9MTShy98uCz37nO",
+      "year": 2007,
+      "title": "Umbrella",
+      "artist": "Rihanna",
+      "notes": "Feat. Jay-Z; 2007 single radio edit."
+    },
+    {
+      "spotifyTrackId": "7tYLyoMAzQDrcCTUE3b6bS",
+      "year": 2007,
+      "title": "J'aime plus Paris",
+      "artist": "Thomas Dutronc"
+    },
+    {
+      "spotifyTrackId": "2pxqMhbQ9xN4epXsaJg6Qe",
+      "year": 2007,
+      "title": "Monsoon",
+      "artist": "Tokio Hotel"
+    },
+    {
+      "spotifyTrackId": "5R9a4t5t5O0IsznsrKPVro",
+      "year": 2008,
+      "title": "Single Ladies (Put a Ring on It)",
+      "artist": "Beyoncé"
+    },
+    {
+      "spotifyTrackId": "1cl6UxttwMTjJXsdyMDUde",
+      "year": 2008,
+      "title": "Toi + Moi",
+      "artist": "Grégoire"
+    },
+    {
+      "spotifyTrackId": "14iN3o8ptQ8cFVZTEmyQRV",
+      "year": 2008,
+      "title": "I Kissed a Girl",
+      "artist": "Katy Perry",
+      "notes": "Album One of the Boys."
+    },
+    {
+      "spotifyTrackId": "1QV6tiMFM6fSOKOGLMHYYg",
+      "year": 2008,
+      "title": "Poker Face",
+      "artist": "Lady Gaga",
+      "notes": "Album The Fame."
+    },
+    {
+      "spotifyTrackId": "1vcxF91pWs9uNwDROuiCPB",
+      "year": 2008,
+      "title": "Savior",
+      "artist": "Rise Against"
+    },
+    {
+      "spotifyTrackId": "4kLLWz7srcuLKA7Et40PQR",
+      "year": 2009,
+      "title": "I Gotta Feeling",
+      "artist": "Black Eyed Peas"
+    },
+    {
+      "spotifyTrackId": "2yXyz4NLTZx9CLdXfLTp5E",
+      "year": 2009,
+      "title": "I Will Not Bow",
+      "artist": "Breaking Benjamin"
+    },
+    {
+      "spotifyTrackId": "0FNFkTfptDRi0AFaulrpOY",
+      "year": 2009,
+      "title": "Comme des enfants",
+      "artist": "Cœur de pirate",
+      "notes": "On the 2008 album; single 2009."
+    },
+    {
+      "spotifyTrackId": "5R8TGuZ8WSbH2ASGlLDpKg",
+      "year": 2009,
+      "title": "Let Me Alone",
+      "artist": "Izïa"
+    },
+    {
+      "spotifyTrackId": "0cahtHEywK64NSWqm2SDTi",
+      "year": 2009,
+      "title": "Help I'm Alive",
+      "artist": "Metric",
+      "notes": "Emily Haines; album Fantasies."
+    },
+    {
+      "spotifyTrackId": "2GYHyAoLWpkxLVa4oYTVko",
+      "year": 2009,
+      "title": "Alors on danse",
+      "artist": "Stromae",
+      "notes": "Radio edit; single released 2009, album Cheese 2010."
+    },
+    {
+      "spotifyTrackId": "4urxRqBRiaH0i20OKBsgxc",
+      "year": 2009,
+      "title": "Break",
+      "artist": "Three Days Grace"
+    },
+    {
+      "spotifyTrackId": "4OSBTYWVwsQhGLF9NHvIbR",
+      "year": 2010,
+      "title": "Rolling in the Deep",
+      "artist": "Adele",
+      "notes": "Single released Nov 2010; the album 21 followed in 2011."
+    },
+    {
+      "spotifyTrackId": "4UEo1b0wWrtHMC8bVqPiH8",
+      "year": 2010,
+      "title": "Nightmare",
+      "artist": "Avenged Sevenfold"
+    },
+    {
+      "spotifyTrackId": "0U0ldCRmgCqhVvD6ksG63j",
+      "year": 2010,
+      "title": "Nightcall",
+      "artist": "Kavinsky",
+      "notes": "French touch; single/EP Nightcall."
+    },
+    {
+      "spotifyTrackId": "60CirPlTOEWOUBus7HxV3B",
+      "year": 2010,
+      "title": "Radioactive",
+      "artist": "Kings of Leon"
+    },
+    {
+      "spotifyTrackId": "5NsOnvpjvH9sCz8TyVOmOz",
+      "year": 2010,
+      "title": "Désolé",
+      "artist": "Sexion d'Assaut"
+    },
+    {
+      "spotifyTrackId": "4yffABDkB5A9flvr9vQFck",
+      "year": 2010,
+      "title": "Howlin' for You",
+      "artist": "The Black Keys"
+    },
+    {
+      "spotifyTrackId": "734dz1YaFITwawPpM25fSt",
+      "year": 2010,
+      "title": "Je veux",
+      "artist": "Zaz"
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 import abiEtOlivier from "@/decks/abi-et-olivier.json";
 import classical from "@/decks/classical.json";
 import classicsInternational from "@/decks/classics-international.json";
+import hits19902010 from "@/decks/hits-1990-2010.json";
 import hitsFr from "@/decks/hits-fr.json";
 import hitsterRock from "@/decks/hitster-rock.json";
 import rockPunkMetal from "@/decks/rock-punk-metal.json";
@@ -25,6 +26,7 @@ export const DECKS: Deck[] = [
   rockPunkMetal as Deck,
   classical as Deck,
   abiEtOlivier as Deck,
+  hits19902010 as Deck,
 ];
 
 export function getDeck(id: string): Deck | undefined {
