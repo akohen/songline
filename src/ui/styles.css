@@ -1196,3 +1196,19 @@ code {
     transition-duration: 0.001ms !important;
   }
 }
+
+/* The QR code must stay dark on light whatever the theme: scanners need the contrast,
+   and the white quiet zone is part of the code. */
+.join-qr {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  align-items: center;
+  text-align: center;
+}
+
+.join-qr__code {
+  width: min(70vw, 280px);
+  height: auto;
+  border-radius: var(--radius);
+}

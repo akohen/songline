@@ -8,6 +8,7 @@ type Props = {
   /** Broadcast the game to nearby phones. A session setting, owned by GameSession. */
   letOthersJoin: boolean;
   onLetOthersJoinChange: (on: boolean) => void;
+  onShowJoinQr: () => void;
   onStart: (deck: Deck, game: GameState) => void;
 };
 
@@ -31,6 +32,7 @@ function yearRange(deck: Deck): string {
 export function GameStartScreen({
   letOthersJoin,
   onLetOthersJoinChange,
+  onShowJoinQr,
   onStart,
 }: Props) {
   /**
@@ -210,6 +212,16 @@ export function GameStartScreen({
             onChange={(event) => onLetOthersJoinChange(event.target.checked)}
           />
         </label>
+      )}
+
+      {timeline && (
+        <button
+          type="button"
+          className="btn btn--tertiary btn--inline"
+          onClick={onShowJoinQr}
+        >
+          Show join QR
+        </button>
       )}
 
       {timeline && teams === 1 && (

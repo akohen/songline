@@ -10,6 +10,8 @@ type Props = {
   letOthersJoin?: boolean;
   /** Present only while a timeline game is in progress. */
   onToggleLetOthersJoin?: (() => void) | undefined;
+  /** Present with `onToggleLetOthersJoin`: a QR code of the join link. */
+  onShowJoinQr?: (() => void) | undefined;
   onSignOut: () => void;
   children: ReactNode;
 };
@@ -26,6 +28,7 @@ export function AppShell({
   onChangeDeck,
   letOthersJoin = false,
   onToggleLetOthersJoin,
+  onShowJoinQr,
   onSignOut,
   children,
 }: Props) {
@@ -41,6 +44,7 @@ export function AppShell({
           },
         ]
       : []),
+    ...(onShowJoinQr ? [{ label: "Show join QR", onSelect: onShowJoinQr }] : []),
     { label: "Sign out", onSelect: onSignOut },
   ];
 

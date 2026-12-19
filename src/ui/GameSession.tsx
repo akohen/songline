@@ -12,6 +12,7 @@ import {
 } from "@/ui/drawAndPlay";
 import { GameStartScreen } from "@/ui/GameStartScreen";
 import { HostSetupScreen } from "@/ui/HostSetupScreen";
+import { JoinQrSheet } from "@/ui/JoinQrSheet";
 import { RoundScreen } from "@/ui/RoundScreen";
 
 type Props = {
@@ -52,6 +53,7 @@ export function GameSession({ getAccessToken, profileName, onSignOut }: Props) {
    * and the save. Off by default. See docs/product/watching.md.
    */
   const [letOthersJoin, setLetOthersJoin] = useState(false);
+  const [qrOpen, setQrOpen] = useState(false);
   /** The broadcast's audio context, while a game is being broadcast. */
   const [broadcast, setBroadcast] = useState<AudioContext | null>(null);
   const broadcastRef = useRef<AudioContext | null>(null);
@@ -178,9 +180,17 @@ export function GameSession({ getAccessToken, profileName, onSignOut }: Props) {
           ? toggleLetOthersJoinInGame
           : undefined
       }
+      onShowJoinQr={
+        stage === "playing" && (game?.timelines.length ?? 0) > 0
+          ? () => setQrOpen(true)
+          : undefined
+      }
       onSignOut={onSignOut}
     >
       {children}
+      {qrOpen && (
+        <JoinQrSheet letOthersJoin={letOthersJoin} onClose={() => setQrOpen(false)} />
+      )}
     </AppShell>
   );
 
@@ -200,6 +210,7 @@ export function GameSession({ getAccessToken, profileName, onSignOut }: Props) {
         <GameStartScreen
           letOthersJoin={letOthersJoin}
           onLetOthersJoinChange={changeLetOthersJoin}
+          onShowJoinQr={() => setQrOpen(true)}
           onStart={startGame}
         />,
       );

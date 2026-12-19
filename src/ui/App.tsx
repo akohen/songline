@@ -7,8 +7,10 @@ import {
   type Microphone,
   openMicrophone,
 } from "@/sync/ggwaveTransport";
+import { isJoinHash } from "@/sync/joinLink";
 import { AuthErrorScreen } from "@/ui/AuthErrorScreen";
 import { GameSession } from "@/ui/GameSession";
+import { JoinScreen } from "@/ui/JoinScreen";
 import { LoginScreen } from "@/ui/LoginScreen";
 import { NotPremiumScreen } from "@/ui/NotPremiumScreen";
 import { WatchScreen } from "@/ui/WatchScreen";
@@ -32,6 +34,12 @@ export function App() {
    */
   const [watching, setWatching] = useState<{ mic: Microphone | null } | null>(null);
 
+  /**
+   * Arrived by a scanned join link. Read once: the hash is dropped on leaving, so a
+   * reload of the watch screen returns to the join screen rather than to nothing.
+   */
+  const [joinLink, setJoinLink] = useState(() => isJoinHash(window.location.hash));
+
   const join = () => setWatching({ mic: canUseMicrophone() ? openMicrophone() : null });
   const rejoin = () => {
     if (watching?.mic) closeMicrophone(watching.mic);
@@ -40,7 +48,22 @@ export function App() {
   const leave = () => {
     if (watching?.mic) closeMicrophone(watching.mic);
     setWatching(null);
+    if (joinLink) {
+      setJoinLink(false);
+      window.history.replaceState(
+        {},
+        "",
+        window.location.pathname + window.location.search,
+      );
+    }
   };
+
+  // Ahead of the auth state: a viewer never signs in, and a phone that already holds a
+  // Spotify session must still be able to follow a game it was invited to.
+  if (watching) {
+    return <WatchScreen mic={watching.mic} onRetry={rejoin} onBack={leave} />;
+  }
+  if (joinLink) return <JoinScreen onJoin={join} />;
 
   switch (state.status) {
     case "loading":
@@ -51,11 +74,6 @@ export function App() {
       );
 
     case "anonymous": {
-      // Before the origin check: a viewer never signs in, so the redirect URI is moot.
-      if (watching) {
-        return <WatchScreen mic={watching.mic} onRetry={rejoin} onBack={leave} />;
-      }
-
       // Catch an origin mismatch before sending the user through consent, not after.
       const origin = checkOrigin(window.location.origin, getRedirectUri());
       if (!origin.ok) {
